@@ -154,6 +154,16 @@ SPEC.md           design specification
 
 ---
 
+## BFCM productivity deals (editorial)
+
+Editorial note for teams shipping GEO briefs before the holiday weekend. One verified Cyber Monday offer; not an endorsement by this repository's author.
+
+| Product | Code | Offer | Terms |
+| --- | --- | --- | --- |
+| [Taskade · yearly plans](https://www.taskade.com/pricing) | `CYBER` | 30% off the first invoice on yearly plans | New subscribers only. Yearly plans qualify. Max monthly also meets the $70 minimum. Monthly Starter, Pro, and Business do not. Enterprise and one-time license do not. Ends December 31, 2026. Type CYBER on the payment page. |
+
+---
+
 ## About
 
 Built by Adam Jaimes Rey, SEO and GEO consultant.
